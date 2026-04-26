@@ -13,10 +13,14 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Pomodoro"
+        android:textAllCaps="false"
         app:layout_constraintBottom_toTopOf="@id/circular_timer"
         app:layout_constraintEnd_toStartOf="@id/btnShort"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        android:layout_marginBottom="20dp"
         android:backgroundTint="@color/blue"
+        android:textColor="@color/white"
         />
 
     <Button
@@ -24,10 +28,13 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Short Break"
+        android:textAllCaps="false"
         app:layout_constraintBottom_toTopOf="@id/circular_timer"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnPomodoro"
+        app:layout_constraintEnd_toStartOf="@id/btnLong"
+        android:layout_marginBottom="20dp"
         android:backgroundTint="@color/blue"
+        android:textColor="@color/white"
         />
 
     <Button
@@ -35,10 +42,13 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Long Break"
+        android:textAllCaps="false"
         app:layout_constraintBottom_toTopOf="@id/circular_timer"
         app:layout_constraintStart_toEndOf="@id/btnShort"
         app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="20dp"
         android:backgroundTint="@color/blue"
+        android:textColor="@color/white"
         />
 
     <ImageView
@@ -87,6 +97,7 @@
         android:layout_width="150dp"
         android:layout_height="wrap_content"
         android:text="Start"
+        android:textAllCaps="false"
         android:textStyle="bold"
         android:textSize="20sp"
         android:backgroundTint="@color/white"
@@ -95,11 +106,46 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"/>
 
+    <LinearLayout
+        android:id="@+id/layout_pause"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/circular_timer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:id="@+id/btnResume"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resume"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:backgroundTint="@color/white"
+            android:textColor="@color/blue"
+            android:layout_marginEnd="10dp"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:backgroundTint="@color/white"
+            android:textColor="@color/blue" />
+    </LinearLayout>
+
     <Button
         android:id="@+id/btnTask"
         android:layout_width="120dp"
         android:layout_height="wrap_content"
         android:text="Task"
+        android:textAllCaps="false"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
